@@ -1,0 +1,5 @@
+{
+  "name": "AR Slot Machine",
+  "description": "A WebAR slot machine game with markerless tracking and exciting win effects.",
+  "requestFramePermissions": ["camera"]
+}
